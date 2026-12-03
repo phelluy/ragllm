@@ -72,15 +72,22 @@ PROVIDERS: Dict[str, ProviderConfig] = {
         # model="mistral-small-3.2-24b",
         api_key_env="ILAAS_API_KEY",
     ),
+    "UNISTRA_QWEN3": ProviderConfig(
+        name="UNISTRA_QWEN3",
+        url="https://conversation.ia.unistra.fr/api/v1/chat/completions",
+        model="qwen3",
+        api_key_env="UNISTRA_API_KEY",
+    ),
 }
 
 # DEFAULT_PROVIDER = "MISTRAL_CODESTRAL"
 # DEFAULT_PROVIDER = "IRMA_LLMCODE"
 #DEFAULT_PROVIDER = "ILAAS_OSS"
-DEFAULT_PROVIDER = "MISTRAL_NEMO"
+# DEFAULT_PROVIDER = "MISTRAL_NEMO"
 # DEFAULT_PROVIDER = "LOCAL_QWEN_CODER"
 # DEFAULT_PROVIDER = "MISTRAL_LARGE"
 # DEFAULT_PROVIDER = "PALGANIA_QWEN3"
+DEFAULT_PROVIDER = "UNISTRA_QWEN3"
 
 
 def get_provider(
